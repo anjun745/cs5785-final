@@ -1,0 +1,116 @@
+{
+  "selection": "Word+char blend T=0.15, N=0.1",
+  "weights": {
+    "Word+char LR C=0.5": 0.75,
+    "Boosted SVD+metadata L=15": 0.15,
+    "Neighbors": 0.1
+  },
+  "delta_log_loss_ci": [
+    -0.009539546078660087,
+    0.0019821223268702156
+  ],
+  "phase_metrics": {
+    "I": {
+      "midterm": {
+        "log_loss": 0.5850834935367889,
+        "roc_auc": 0.7582720588235294,
+        "average_precision": 0.7992433926892204,
+        "brier": 0.19937098103755657
+      },
+      "final": {
+        "log_loss": 0.5775344205061289,
+        "roc_auc": 0.7669117647058823,
+        "average_precision": 0.8126855679869003,
+        "brier": 0.19620172390695964
+      }
+    },
+    "II": {
+      "midterm": {
+        "log_loss": 0.5991109106779465,
+        "roc_auc": 0.7364886472657499,
+        "average_precision": 0.7183009313411837,
+        "brier": 0.20652382502788472
+      },
+      "final": {
+        "log_loss": 0.5914264372453256,
+        "roc_auc": 0.7424368404221299,
+        "average_precision": 0.7290835584603319,
+        "brier": 0.20373822173091427
+      }
+    },
+    "III": {
+      "midterm": {
+        "log_loss": 0.5154727725999301,
+        "roc_auc": 0.7888550135501354,
+        "average_precision": 0.8777017895046904,
+        "brier": 0.1723353066699199
+      },
+      "final": {
+        "log_loss": 0.5187267724087057,
+        "roc_auc": 0.7870257452574526,
+        "average_precision": 0.8801449659228621,
+        "brier": 0.1738986589126363
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "I": {
+        "n": 1012,
+        "success": 0.5662055335968379,
+        "year_min": 1995.0,
+        "year_max": 2013.0
+      },
+      "II": {
+        "n": 3950,
+        "success": 0.4769620253164557,
+        "year_min": 1995.0,
+        "year_max": 2013.0
+      },
+      "III": {
+        "n": 3075,
+        "success": 0.6533333333333333,
+        "year_min": 1993.0,
+        "year_max": 2013.0
+      }
+    },
+    "validation": {
+      "I": {
+        "n": 149,
+        "success": 0.5704697986577181,
+        "year_min": 1999.0,
+        "year_max": 2013.0
+      },
+      "II": {
+        "n": 501,
+        "success": 0.47105788423153694,
+        "year_min": 1995.0,
+        "year_max": 2013.0
+      },
+      "III": {
+        "n": 363,
+        "success": 0.6611570247933884,
+        "year_min": 1995.0,
+        "year_max": 2013.0
+      }
+    },
+    "test": {
+      "I": {
+        "n": 500,
+        "year_min": 2014.0,
+        "year_max": 2020.0
+      },
+      "II": {
+        "n": 500,
+        "year_min": 2014.0,
+        "year_max": 2021.0
+      },
+      "III": {
+        "n": 500,
+        "year_min": 2014.0,
+        "year_max": 2020.0
+      }
+    }
+  },
+  "annotated_multiple": 19
+}
