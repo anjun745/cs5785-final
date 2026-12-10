@@ -1,0 +1,18 @@
+Midterm: TF-IDF LR (view 1) & 0.5666 & 0.6085 & 0.5648 & 0.761 & 0.700 \\
+PubMedBERT LR (view 2) & 0.5931 & 0.6228 & 0.5697 & 0.731 & 0.702 \\
+Structured LR (view 3) & 0.6253 & 0.6569 & 0.5986 & 0.683 & 0.649 \\
+\addlinespace[1pt]
+Struct.+history LR, history out-of-fold & 0.5990 & 0.6357 & 0.6015 & 0.724 & 0.676 \\
+Struct.+history LR, history point-in-time & 0.6159 & 0.6544 & 0.5832 & 0.697 & 0.687 \\
+\addlinespace[1pt]
+LightGBM, history out-of-fold & 0.6009 & 0.6435 & 0.5779 & 0.736 & 0.701 \\
+LightGBM, history point-in-time & 0.6070 & 0.6518 & 0.5743 & 0.725 & 0.715 \\
+\addlinespace[1pt]
+ComponentNet, no history & 0.6010 & 0.6310 & 0.5601 & 0.726 & 0.715 \\
+ComponentNet, history out-of-fold & 0.5897 & 0.6217 & 0.5745 & 0.741 & 0.704 \\
+ComponentNet, history point-in-time & 0.5956 & 0.6261 & 0.5591 & 0.734 & 0.718 \\
+\addlinespace[1pt]
+Stack, meta-learner on random folds & 0.5788 & 0.6204 & 0.5706 & 0.750 & 0.719 \\
+Stack, meta-learner on forward folds & 0.5716 & 0.6101 & 0.5546 & 0.758 & 0.719 \\
+\addlinespace[1pt]
+\textbf{Final: equal-weight average of 5 views} & 0.5734 & 0.6080 & 0.5502 & 0.752 & 0.727 \\

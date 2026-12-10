@@ -1,0 +1,11 @@
+.venv/
+data/
+*.zip
+/*.pdf
+final/hint_work/
+final/cache/
+final/cache_embed_*.log
+report/
+/HINT_Final_Project.ipynb
+.DS_Store
+__pycache__/
